@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+    <html lang ="en">
+        <head>
+            <title>Week 2 Assignment</title>
+        </head>
+        <body>
+            <h1>Enhanced HTML Elements</h1>
+            <h2>Definition List</h2>
+            <dl>
+                <dt>Mathematics</dt>
+                <dd>It involves problem solving and logical thinking while playing with numbers nd operations.</dd>
+                <dt>Biology</dt>
+                <dd>It is the scientific study of living things</dd>
+            <h2>Nested Lists</h2>
+            <ol>
+                <li>Subjects</li>
+                <ul>
+                    <li>Mathematics</li>
+                    <li>Biology</li>
+                    <li>Chemistry</li>
+                    <li>English</li>
+                </ul>
+                <li>Shapes</li>
+                <ul>
+                    <li>Circle</li>
+                    <li>Square</li>
+                    <li>Triangle</li>
+                </ul>
+            </ol>
+            <h2>Media</h2>
+            <h3>Video</h3>
+            <video width="600" height="350" controls>
+                <source src="https://videos.pexels.com/video-files/14894140/14894140-uhd_2560_1440_30fps.mp4">
+            </video>
+            <h2>Tables</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Gender</th>
+                        <th>Favourite colour</th>
+                        <th>Country</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Fay Mae</td>
+                        <td>Female</td>
+                        <td>Pink</td>
+                        <td>Kenya</td>
+                    </tr>
+                    <tr>
+                        <td>Kim Eungsu</td>
+                        <td>Male</td>
+                        <td>Blue</td>
+                        <td>South Korea</td>
+                    </tr>
+                </tbody>
+            </table>
+            <h2>Forms </h2>
+            <h3>Form's Instructions</h3>
+            <ul>
+                <li>All required fields must be filled before submission.</li>
+                <li>Use a valid email format (fay@gmail.com).</li>
+                <li>Password must be at least 8 characters long.</li>
+            </ul>
+            <h3>Student Registration Form</h3>
+            <form action="...location" method="how">
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your full name">
+                <br><br>
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" placeholder="fay@gmail.com">
+                <br><br>
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob"required>
+                <br><br>
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" placeholder="e.g. +254712345678">
+                <br><br>
+                <label for="course">Select Course:</label>
+                <select id="course" name="course" required>
+                    <option value="">-- Choose a course --</option>
+                    <option value="web">Web Development</option>
+                    <option value="data">Data Science</option>
+                    <option value="cloud">Cloud Computing</option>
+                </select>
+                <br><br>
+                <label>Preferred Mode of Study:</label>
+                <br><br>
+                <input type="radio" id="online" name="mode" value="online">
+                <label for="online">Online</label>
+                <br><br>
+                <input type="radio" id="physical" name="mode" value="physical">
+                <label for="physical">Physical</label>
+                <br><br>
+                <label>Skills you have (Select all that apply):</label>
+                <br><br>
+                <input type="checkbox" id="html" name="skills" value="HTML">
+                <label for="html">HTML</label>
+                <br><br>
+                <input type="checkbox" id="css" name="skills" value="CSS">
+                <label for="css">CSS</label>
+                <br><br>
+                <input type="checkbox" id="python" name="skills" value="Python">
+                <label for="python">Python</label>
+                <br><br>
+                <label for="comments">Comments:</label>
+                <textarea id="comments"name="comments" rows="4" columns="25"></textarea>
+                <br><br>
+                <input type="submit" value="Submit">
+            </form>
+        </body>
+    </html>
+            
